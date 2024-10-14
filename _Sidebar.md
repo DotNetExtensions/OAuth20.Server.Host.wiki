@@ -4,7 +4,7 @@
   - [Docker](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Deployment-Docker)
   - [Kubernetes](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Deployment-Kubernetes)
   - [Helm](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Deployment-Helm)
-  - [Windows Service](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Deployment-WindowsSerivce)
+  - [Windows Service](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Deployment-WindowsService)
   - [IIS](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Deployment-IIS)
 - [Glossary](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Glossary)
 - [FAQ](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/FAQ)

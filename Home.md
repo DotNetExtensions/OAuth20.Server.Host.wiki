@@ -43,21 +43,13 @@ This wiki serves as the comprehensive documentation hub for **OAuth20.Server.Hos
 
 ## Documentation
 
-### API
-
-- **[API Overview](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/API-Overview)**: High-level overview of the API, including concepts, architecture, and usage examples.
-- **[Assemblies (DotNetExtensions.OAuth20)](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/API-Assemblies-Overview)**:
-  - [Server.Host](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/API-Assemblies-DotNetExtensions.OAuth20.Server.Host-Overview)
-  - [Server.Host.WindowsService](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/API-Assemblies-DotNetExtensions.OAuth20.Server.Host.WindowsService-Overview)
-  - [Server.Host.Iis](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/API-Assemblies-DotNetExtensions.OAuth20.Server.Host.Iis-Overview)
-
 ### Codebase
 
 - **[Codebase Overview](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Codebase-Overview)**: Detailed explanation of the project's structure and components.
 - **[Projects (DotNetExtensions.OAuth20)](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Codebase-Projects-Overview)**:
   - [Server.Host](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Codebase-Projects-DotNetExtensions.OAuth20.Server.Host-Overview)
   - [Server.Host.WindowsService](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Codebase-Projects-DotNetExtensions.OAuth20.Server.Host.WindowsService-Overview)
-  - [Server.Host.Iis](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Codebase-Projects-DotNetExtensions.OAuth20.Server.Host.Iis-Overview)
+  - [Server.Host.IIS](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Codebase-Projects-DotNetExtensions.OAuth20.Server.Host.IIS-Overview)
 - **[Tests](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Codebase-Tests-Overview)**:
   - [Integration Tests](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Codebase-Tests-Integration-Overview)
   - [End-to-End Tests](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Codebase-Tests-E2E-Overview)

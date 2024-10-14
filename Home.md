@@ -18,13 +18,14 @@ This wiki serves as the comprehensive documentation hub for **OAuth20.Server.Hos
 <!--- **[Quick Start Tutorial](https://github.com/DotNetExtensions/OAuth20/wiki/Quick-Start)**: Learn how to set up a basic OAuth 2.0 server with minimal configuration.-->
 - **[Repository README](https://github.com/DotNetExtensions/OAuth20.Server.Host/blob/main/README.md)**: For a detailed repository overview and additional information.
 
-## Setup Guides
+## Deployment Guides
 
-- **[Setup Overview](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Setup-Overview)**: General setup information.
-  - **[Docker](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Setup-Docker)**: Instructions for deploying with Docker.
-  - **[Kubernetes](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Setup-Kubernetes)**: Guide for Kubernetes deployment.
-  - **[Helm](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Setup-Helm)**: Using Helm charts for deployment.
-  - **[Windows Service or IIS](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Setup-Windows-Service-Or-IIS)**: Setup instructions for Windows environments.
+- **[Setup Overview](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Deployment-Overview)**: General deployment information.
+  - **[Docker](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Deployment-Docker)**: Instructions for deploying with Docker.
+  - **[Kubernetes](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Deployment-Kubernetes)**: Guide for Kubernetes deployment.
+  - **[Helm](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Deployment-Helm)**: Using Helm charts for deployment.
+  - **[Windows Service](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Deployment-WindowsService)**: Deployment instructions for Windows Service.
+  - **[IIS](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Deployment-IIS)**: Deployment instructions for Windows IIS.
 
 ## Glossary
 
@@ -47,9 +48,9 @@ This wiki serves as the comprehensive documentation hub for **OAuth20.Server.Hos
 
 - **[Codebase Overview](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Codebase-Overview)**: Detailed explanation of the project's structure and components.
 - **[Projects (DotNetExtensions.OAuth20)](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Codebase-Projects-Overview)**:
-  - [Server.Host](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Codebase-Projects-DotNetExtensions.OAuth20.Server.Host-Overview)
-  - [Server.Host.WindowsService](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Codebase-Projects-DotNetExtensions.OAuth20.Server.Host.WindowsService-Overview)
-  - [Server.Host.IIS](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Codebase-Projects-DotNetExtensions.OAuth20.Server.Host.IIS-Overview)
+  - [Server.Host](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Codebase-Projects-Server.Host-Overview)
+  - [Server.Host.WindowsService](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Codebase-Projects-Server.Host.WindowsService-Overview)
+  - [Server.Host.IIS](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Codebase-Projects-Server.Host.IIS-Overview)
 - **[Tests](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Codebase-Tests-Overview)**:
   - [Integration Tests](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Codebase-Tests-Integration-Overview)
   - [End-to-End Tests](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/Codebase-Tests-E2E-Overview)
@@ -59,8 +60,8 @@ This wiki serves as the comprehensive documentation hub for **OAuth20.Server.Hos
 ## GitHub Workflows
 
 - **[GitHub Workflows Overview](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/GitHub-Workflows-Overview)**: Overview of our CI/CD processes.
-  - **[CI Workflows](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/GitHub-Workflows-CI-Workflows)**: Continuous Integration processes and status.
-  - **[CD Workflows](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/GitHub-Workflows-CD-Workflows)**: Continuous Deployment strategies and implementation.
+  - **[CI Workflows](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/GitHub-Workflows-CI-Overview)**: Continuous Integration processes and status.
+  - **[CD Workflows](https://github.com/DotNetExtensions/OAuth20.Server.Host/wiki/GitHub-Workflows-CD-Overview)**: Continuous Deployment strategies and implementation.
 
 ## Contributing
 
